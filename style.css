@@ -346,9 +346,9 @@ main { max-width: calc(var(--wrap) + 2 * var(--gutter)); margin: 0 auto; padding
   .reel-nav button { padding: 5px 4px; font-size: 10px; }
   .reel-nav .reel-pause, .reel-nav .reel-sound { width: 24px; height: 24px; margin-left: 4px; }
   .nav-anchor { display: none; }
-  /* Eight icons fit one row on a 375px phone */
-  .hero-icons { gap: 6px; }
-  .hero-icons a { width: 36px; height: 36px; }
+  /* Nine icons fit one row on a 375px phone (9 × 32 + 8 × 5 = 328px) */
+  .hero-icons { gap: 5px; }
+  .hero-icons a { width: 32px; height: 32px; }
   .hero {
     background:
       linear-gradient(to bottom, rgba(11, 11, 12, .55) 0%, transparent 12%, transparent 30%, rgba(11, 11, 12, .9) 50%, var(--bg) 57%),
