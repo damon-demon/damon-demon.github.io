@@ -337,6 +337,10 @@ main { max-width: calc(var(--wrap) + 2 * var(--gutter)); margin: 0 auto; padding
   font-family: var(--mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase;
   color: var(--muted); border-top: 1px solid var(--border);
 }
+/* A quiet link to the LLM notes: reads as a footer mark, lights only on hover/focus. */
+.footer-bot { align-self: center; display: grid; place-items: center; padding: 8px; margin: -8px; color: var(--muted); opacity: .55; transition: color .2s, opacity .2s; }
+.footer-bot:hover, .footer-bot:focus-visible { color: var(--accent); opacity: 1; }
+.footer-bot svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 
 /* ---------- Mobile ---------- */
 @media (max-width: 720px) {
@@ -374,6 +378,7 @@ main { max-width: calc(var(--wrap) + 2 * var(--gutter)); margin: 0 auto; padding
   .pub { padding: 18px 12px; margin: 0 -12px; }
   .pub-title { flex-basis: 100%; font-size: 17px; }
   .footer { flex-direction: column; }
+  .footer-bot { align-self: flex-start; }
 }
 
 /* ---------- Reduced motion ---------- */
